@@ -5,3 +5,4 @@ Bilgisayar Mühendisliğine Giriş dersinde öğrendiğim konuları ve aklımda 
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 20.12.2026 | İkili sayı sistemi | [sayilar/ikilik.md](sayilar/ikilik.md) |
